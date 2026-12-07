@@ -104,7 +104,7 @@ http://localhost:8080
 - \[ ] Phase 7. Performance Benchmark and Failure Recovery
 - \[ ] Phase 8. Documentation and Visualization
 
-## Development Log
+## [Development Log](docs/development-log)
 
 ### 2026-12-03 — Initial Infrastructure Setup
 
